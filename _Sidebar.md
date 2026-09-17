@@ -1,0 +1,52 @@
+**[Home](Home)**
+
+**总览**
+- [架构](架构)
+- [路线图](路线图)
+- [命名规范](命名规范)
+- [贡献指南](贡献指南)
+
+**组件**
+- [技能目录](技能目录)
+- [子代理](子代理)
+- [Hooks](Hooks)
+- [MCP](MCP)
+- [工作流](工作流)
+  - [adversarial-review](adversarial-review)
+  - [design-review](design-review)
+
+**技能**
+- [algorithms](skill-algorithms)
+- [api-design-go](skill-api-design-go)
+- [backend-patterns](skill-backend-patterns)
+- [clickhouse-go](skill-clickhouse-go)
+- [cr](skill-cr)
+- [deploy-k8s](skill-deploy-k8s)
+- [design-patterns](skill-design-patterns)
+- [diagram-png-export](skill-diagram-png-export)
+- [etcd-go](skill-etcd-go)
+- [golang-patterns](skill-golang-patterns)
+- [go-performance](skill-go-performance)
+- [go-runtime](skill-go-runtime)
+- [go-style](skill-go-style)
+- [go-test](skill-go-test)
+- [grpc-go](skill-grpc-go)
+- [idempotency-go](skill-idempotency-go)
+- [k8s-go](skill-k8s-go)
+- [kafka-go](skill-kafka-go)
+- [mongodb-go](skill-mongodb-go)
+- [multi-tenant-go](skill-multi-tenant-go)
+- [otel-go](skill-otel-go)
+- [pulsar-go](skill-pulsar-go)
+- [redis-go](skill-redis-go)
+- [reqloop](skill-reqloop)
+- [reqloop-lite](skill-reqloop-lite)
+- [resilience-go](skill-resilience-go)
+- [tdd-go](skill-tdd-go)
+
+**子代理**
+- [code-reviewer](agent-code-reviewer)
+- [db-specialist](agent-db-specialist)
+- [golang-pro](agent-golang-pro)
+- [k8s-devops](agent-k8s-devops)
+- [security-auditor](agent-security-auditor)
